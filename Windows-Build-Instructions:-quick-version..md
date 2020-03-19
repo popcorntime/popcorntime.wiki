@@ -1,5 +1,7 @@
 If you are interested in windows builds here is one approach.
+
 It assumes some familiarity with PowerShell command line and git command or git desktop.
+
 This was tested on Win10 build 19582 Win64.
 
 ## 1. Install chocolatey from https://chocolatey.org/install
