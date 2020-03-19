@@ -2,8 +2,8 @@ If you are interested in windows builds here is one approach.
 It assumes some familiarity with PowerShell command line and git command or git desktop
 
 ## 1. Install chocolatey from https://chocolatey.org/install
-* download the PowerShell script and save locally
-* open admin PowerShell and set execution policy to allow unsigned scripts (only needed if you never did this before)
+* download the PowerShell script and save locally https://chocolatey.org/install.ps1
+* open admin PowerShell and set execution policy to allow unsigned scripts (only needed if you never did this before and only do this if you fully understand the security implications.)
 * run script you saved above
 * close and re-open the admin PowerShell session
 
