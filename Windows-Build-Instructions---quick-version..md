@@ -15,8 +15,8 @@ It assumes some familiarity with PowerShell command line and git command or git 
 * choco install yarn
 * yarn add gulp
 
-4. build popcorn-time
+## 4. build popcorn-time
 * ensure you are at root of popcorn-time cloned repo
 * yarn gulp build
 
-There are some dependency errors shown these do not seem to cause an issue.
+There are some dependency errors shown these do not seem to cause an issue. Please feel free to add contributions to this wiki.
