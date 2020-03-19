@@ -8,7 +8,7 @@ It assumes some familiarity with PowerShell command line and git command or git 
 * close and re-open the admin PowerShell session
 
 ## 2. Clone the popcorn-desktop repo
-* i will assume you now how to do this.
+* i will assume you know how to do this.
 
 ## 3. Install yarn
 * choco install nodejs
