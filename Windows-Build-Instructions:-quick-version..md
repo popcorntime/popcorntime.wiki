@@ -1,6 +1,7 @@
 If you are interested in doing a windows build while waiting for a new release, here is one approach.
 
-It assumes some familiarity with PowerShell command line and git command or git desktop. It also assumes you didn't have nodejs already installed.
+It assumes some familiarity with PowerShell command line and git command or git desktop. 
+It also assumes you didn't have nodejs or yarn already installed.
 
 This was tested on Win10 build 19582 Win64.
 
