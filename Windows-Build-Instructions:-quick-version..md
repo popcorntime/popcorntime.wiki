@@ -1,4 +1,4 @@
-If you are interested in windows builds here is one approach.
+If you are interested in doing a windows build while waiting for a new release, here is one approach.
 
 It assumes some familiarity with PowerShell command line and git command or git desktop.
 
