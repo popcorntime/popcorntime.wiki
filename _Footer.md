@@ -1,2 +1,0 @@
-**Current Infos and Updates:**
-[Information regarding Website and App either down or not usable](https://github.com/popcorn-official/popcorn-desktop/wiki/Information-regarding-Website-and-App-either-down-or-not-usable.)
