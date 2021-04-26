@@ -1,1 +1,1 @@
-This is for correct news and instructions only. Please make sure to link all news in the news area.
+This is for correct news, infos and instructions only. Please make sure to link all news in the news area and update this regularly.
