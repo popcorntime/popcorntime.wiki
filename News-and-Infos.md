@@ -1,4 +1,4 @@
-## Welcome to the Popcorntime Wiki with news and infos about Popcorntime!
+## Welcome to the Popcorntime Wiki with News and Infos about Popcorntime!
 
 ### **Current Infos and Updates:**
 * [Information regarding Website and App either down or not usable](https://github.com/popcorn-official/popcorn-desktop/wiki/Information-regarding-Website-and-App-either-down-or-not-usable.)
