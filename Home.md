@@ -1,6 +1,6 @@
 # Welcome to the Popcorn Time wiki!
 
-### Pages:
+### Index:
 
 * #### [Git Flow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Flow)
 
