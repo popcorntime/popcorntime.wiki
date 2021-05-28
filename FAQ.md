@@ -11,11 +11,14 @@ Run the app, go to settings, find the API server section and copy/paste either h
 * ### Series not loading  
 Copy/paste https://popcorn-ru.tk/ into the 'Custom Series Server' (follow Movies not loading steps for help).
 
-* ### App not closing or Watch Now not responding  
-You haven't updated to the latest build (check above).
-
 * ### Movies/Series unavailable  
 Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series then search for a full season torrent instead of individual episodes, they are usually better seeded.  
+
+* ### App not closing  
+You haven't updated to the latest build (check above).
+
+* ### Watch Now not responding  
+You haven't updated to the latest build (check above).
 
 * ### Download not starting / stays on connecting  
 If the movie/episode has good health (green dot) then you'll probably need a VPN and if it has bad health (red dot) then use the Torrent Collection as detailed above.
