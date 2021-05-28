@@ -1,4 +1,4 @@
-# Welcome to the popcorn-desktop wiki!
+# Welcome to the Popcorn Time wiki!
 
 ### Pages:
 
