@@ -25,7 +25,3 @@ Try creating an account on OpenSubtitles.org and add the details in the app's se
 
 ### VPN prompt  
 This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in settings. If you have your own VPN it will still work with the app.
-
-&nbsp;
-
-*- Copied from https://www.reddit.com/r/PopCornTimeApp/wiki/faq -*
