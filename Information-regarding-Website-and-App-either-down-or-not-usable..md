@@ -1,40 +1,29 @@
-**The official website, the forum site and the Dev build site have all been taken down probably due to the recently reported legal issue. [➝ Read here.](https://torrentfreak.com/popcorn-time-plans-to-make-a-comeback-despite-legal-trouble-210423/)
-There is now a workaround with all OS official builds hosted at http://popcorn-ru.tk/build/**
+**The official website, the forum site, the dev builds site and the API have all been taken down due to the recent legal issues but there is now a workaround with official builds for all OS hosted at http://popcorn-ru.tk/build/**
 
-The following is a current list of issues which users are regularly posting about:
+**(!) First step for any issue is to update to the latest official build from http://popcorn-ru.tk/build/ (currently #458)** or if you're using something else then look on that particular forum/sub/etc.
 
-First step for any issue is to update to the latest working Dev build (see link above) (currently #458)
+* **Movies not loading:**  
+Run the app, go to settings, find the API server section and copy/paste either https://yts.mx/ (VPN maybe required) or https://popcorn-ru.tk/ into the 'Custom Movies Server' (see image [here](https://i.imgur.com/4SKSj1b.jpeg)) then restart the app when prompted.  
+To change back to the default API just clear the textbox and restart the app.
 
-**Series not loading**
+* **Series not loading:**  
+Copy/paste https://popcorn-ru.tk/ into the 'Custom Series Server' (follow Movies not loading steps for help).
 
-The official API is currently down so copy/paste https://popcorn-ru.tk/ into the 'Custom Series Server' (follow Movies not updating steps for help).
+* **App not closing or Watch Now not responding:**  
+You haven't updated to the latest build (check above).
 
-**Movies not updating**
+* **Movies/Series unavailable:**  
+Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series then search for a full season torrent instead of individual episodes, they are usually better seeded.  
 
-Run the app then go to settings, check 'show advanced settings', find the API server section and copy/paste either https://yts.mx/ (VPN maybe required) or https://popcorn-ru.tk/ into the 'Custom Movies Server'.
-
-Restart the app when prompted and this will 'fix' the current movies updating issue.
-
-To change back to the default API, delete the text and restart the app.
-
-**App not closing or Watch Now not responding**
-
-You haven't updated to latest Dev build from link above.
-
-**Movies/Series unavailable**
-
-Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites into the Torrent Collection page. If it's a series then search for a full season instead of individual episodes.
-
-**Download not starting (stays on connecting)**
-
+* **Download not starting (stays on connecting):**  
 If the movie/episode has good health (green dot) then you'll probably need a VPN and if it has bad health (red dot) then use the Torrent Collection as detailed above.
 
-**Subtitles**
+* **Doesn't fetch subtitles:**  
+Try creating an account on OpenSubtitles.org and add the details in the app's settings page.
 
-Create an account on OpenSubtitles.org and add the details in the apps settings page.
+* **VPN prompt:**  
+This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in settings. If you have your own VPN it will still work with the app.
 
-**VPN prompt**
+&nbsp;
 
-This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in settings. If you have (or need) a personal VPN it will still work with the app.se of a legal issue and the old app version 3.1
-
-Copied from the r/Popcorntimeapp Reddit **https://www.reddit.com/r/PopCornTimeApp/**
+*- Copied from https://www.reddit.com/r/PopCornTimeApp/wiki/faq -*
