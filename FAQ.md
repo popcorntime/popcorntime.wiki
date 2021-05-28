@@ -1,6 +1,7 @@
 # FAQ
 
-**UPDATE: The official website, the forum site, the dev builds site and the API have all been taken down due to the recent legal issues but there is now a workaround with official builds for all OS hosted at http://popcorn-ru.tk/build/**
+### UPDATE (Apr 12, 2021):  
+The official website, the forum site, the dev builds site and the API have all been taken down due to the recent legal issues but there is now a workaround with official builds for all OS hosted at http://popcorn-ru.tk/build/**
 
 **(!) First step for any issue is to update to the latest official build from http://popcorn-ru.tk/build/ (currently #458)** or if you're using something else then look on that particular forum/sub/etc.
 
