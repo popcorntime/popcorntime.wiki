@@ -7,5 +7,3 @@
 * #### [FAQ](https://github.com/popcorn-official/popcorn-desktop/wiki/FAQ)
 
 * #### [Git Workflow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Workflow)
-
-* #### [Windows Build Instructions: Quick version](https://github.com/popcorn-official/popcorn-desktop/wiki/Windows-Build-Instructions:-Quick-version)
