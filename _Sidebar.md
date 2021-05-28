@@ -1,1 +1,7 @@
-This is for correct news, infos and instructions only. Please make sure to link all news in the news area and update this regularly.
+### Pages:
+
+* #### [Home](https://github.com/popcorn-official/popcorn-desktop/wiki/) (this page)
+
+* #### [FAQ](https://github.com/popcorn-official/popcorn-desktop/wiki/FAQ)
+
+* #### [Git Workflow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Workflow)
