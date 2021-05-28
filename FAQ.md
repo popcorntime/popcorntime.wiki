@@ -5,8 +5,7 @@
 **(!) First step for any issue is to update to the latest official build from http://popcorn-ru.tk/build/ (currently #458)** or if you're using something else then look on that particular forum/sub/etc.
 
 * ### Movies not loading  
-Run the app, go to settings, find the API server section and copy/paste either https://yts.mx/ (VPN maybe required) or https://popcorn-ru.tk/ into the 'Custom Movies Server' (see image [here](https://i.imgur.com/4SKSj1b.jpeg)) then restart the app when prompted.  
-To change back to the default API just clear the textbox and restart the app.
+Run the app, go to settings, find the API server section and copy/paste either https://yts.mx/ (VPN maybe required) or https://popcorn-ru.tk/ into the 'Custom Movies Server' (see image [here](https://i.imgur.com/4SKSj1b.jpeg)) then restart the app when prompted. To change back to the default API just clear the textbox and restart the app.
 
 * ### Series not loading  
 Copy/paste https://popcorn-ru.tk/ into the 'Custom Series Server' (follow Movies not loading steps for help).
