@@ -1,1 +1,0 @@
-*&nbsp;*Copied from https://www.reddit.com/r/PopCornTimeApp/wiki/faq*
