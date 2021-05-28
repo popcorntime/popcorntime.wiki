@@ -1,7 +1,7 @@
 ### Pages:
 
-* #### [Home](https://github.com/popcorn-official/popcorn-desktop/wiki/) (this page)
+* [Home](https://github.com/popcorn-official/popcorn-desktop/wiki/) (this page)
 
-* #### [FAQ](https://github.com/popcorn-official/popcorn-desktop/wiki/FAQ)
+* [FAQ](https://github.com/popcorn-official/popcorn-desktop/wiki/FAQ)
 
-* #### [Git Workflow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Workflow)
+* [Git Workflow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Workflow)
