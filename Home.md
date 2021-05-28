@@ -4,7 +4,7 @@
 
 * #### [Home](https://github.com/popcorn-official/popcorn-desktop/wiki/) (this page)
 
-* #### [Git Flow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Flow)
+* #### [Git Workflow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git Workflow)
 
 * #### [Windows Build Instructions: quick version](https://github.com/popcorn-official/popcorn-desktop/wiki/Windows-Build-Instructions:-quick-version)
 
