@@ -9,7 +9,7 @@
 * ### Movies / Series list not loading  
 Run the app, go to settings, find the API server section and copy/paste either https://yts.mx/ (VPN maybe required) or https://popcorn-ru.tk/ into the 'Custom Movies Server' (see image [here](https://i.imgur.com/4SKSj1b.jpeg)) or https://popcorn-ru.tk/ into the 'Custom Series Server' then restart the app when prompted. To change back to the default API just clear the relevant textbox and restart the app.
 
-* ### Movies/Series unavailable  
+* ### Movies / Series unavailable  
 Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series then search for a full season torrent instead of individual episodes, they are usually better seeded.  
 
 * ### App not closing  
