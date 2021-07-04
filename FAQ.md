@@ -23,7 +23,7 @@ This is only a reminder / advert to use a VPN which can be removed by unchecking
 
 &nbsp;
 
-*- last updated on Jul 04, 2021 -*
+*- last updated on Jul 04, 2021*
 
 ***
 
