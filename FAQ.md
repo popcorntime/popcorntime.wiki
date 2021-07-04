@@ -1,6 +1,6 @@
 # FAQ
 
-* ### Important Notice  
+* ### (!) Important Notice  
 **The official website, the forum site, the dev builds site and the API have all been taken down due to the recent legal issues but there is now a workaround with official builds for all OS hosted at http://popcorn-ru.tk/build/**  
 &nbsp;  
 **(!) First step for any issue is to check your version,** there are other apps using the same name, if your app looks like [**this**](https://i.redd.it/j60xy6g1yz471.png) or [**this**](https://i.redd.it/vtsyf95tol371.jpg), shows popups or asks for money its not our version. **Download the official app or find support for your app on its own forum/site/subreddit.**  
