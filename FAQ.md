@@ -15,12 +15,6 @@ Unfortunately there are no known compatible Anime APIs at the moment. If one exi
 * ### Movies / Series / Anime unavailable  
 Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series then search for a full season torrent instead of individual episodes, they are usually better seeded.  
 
-* ### App not closing  
-You haven't updated to the latest version (check above).
-
-* ### Watch Now not responding  
-You haven't updated to the latest version (check above).
-
 * ### Download not starting / stays on connecting  
 If the movie/episode has good health (green dot) then something is blocking the connection. It might be something locally on your system/network or it might be your ISP in which case you might need a VPN. If you already have a VPN make sure you are connected to a server that supports p2p. If the movie/episode has bad health (red dot) then use the Torrent Collection as detailed above. You could also try enabling 'Protocol Encryption' in the settings, it will allow you to connect to more peers (any that also use PE/MSE) but might also result in increased CPU usage and/or UI lag spikes.
 
