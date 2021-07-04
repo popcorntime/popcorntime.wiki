@@ -19,7 +19,7 @@ If the movie/episode has good health (green dot) then something is blocking the 
 It might be that OpenSubtitles.org is having issues or doing maintenance. If they are not or if this continues for an extended amount of time, or if you just want, you could try creating an OpenSubtitles account and connecting with it in Popcorn Time's settings. It should solve some issues an unregistered user might have.
 
 * ### VPN prompt  
-This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in settings. If you have your own VPN it will still work with the app.
+This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in the Settings. If you have your own VPN it will still work with the app.
 
 ***
 
