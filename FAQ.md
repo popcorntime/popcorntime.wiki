@@ -20,10 +20,6 @@ It might be that OpenSubtitles.org is having issues or doing maintenance. If the
 * ### VPN prompt  
 This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in the Settings. If you have your own VPN it will still work with the app.
 
-&nbsp;
-
-*- last updated on Jul 04, 2021*
-
 ***
 
 Sources:
