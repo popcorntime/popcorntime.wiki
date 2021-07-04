@@ -9,7 +9,7 @@
 * ### Movies / Series / Anime list not loading  
 Go to Settings, find the API server section and select one of the suggested APIs from the popup menu that is displayed when you click a Custom API field then restart the app when prompted. If you know of any other compatible APIs they will also work. To change back to the default API just clear the relevant textbox and restart the app again. (*unfortunately there are no known compatible Anime APIs at the moment. If one exists in the future, or support is added for an existing but not compatible one, it will be added here as well as in the suggested API list in the app)
 
-* ### Movies / Series / Anime unavailable  
+* ### Movie / Series / Anime unavailable  
 Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series then search for a full season torrent instead of individual episodes, they are usually better seeded.
 
 * ### Download not starting / stays on connecting  
