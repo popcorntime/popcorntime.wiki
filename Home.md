@@ -7,3 +7,5 @@
 * #### [FAQ](https://github.com/popcorn-official/popcorn-desktop/wiki/FAQ)
 
 * #### [Git Workflow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Workflow)
+
+* #### [Raspberry Support](https://github.com/popcorn-official/popcorn-desktop/wiki/Run-on-Raspberry-Pi-4)
