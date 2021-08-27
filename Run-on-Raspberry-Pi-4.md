@@ -34,11 +34,11 @@ gulp build
 wget -c https://github.com/LeonardLaszlo/nw.js-armv7-binaries/releases/download/v0.46.5/v0.46.5.tar.gz
 
 # Extract `chrome sdk` dist
-tar -xzvf v0.46.5.tar.gz dist/nwjs-sdk-chrome-ffmeg-branding/nwjs-sdk-v0.46.5-linux-arm.tar.gz --to-command='tar -xzvf -'
+tar -xzvf v0.46.5.tar.gz dist/nwjs-sdk-chrome-ffmpeg-branding/nwjs-sdk-v0.46.5-linux-arm.tar.gz --to-command='tar -xzvf -'
 
 # Now replace the linux32 folder containing non arm code with the one we just extracted
 rm -rf cache/0.44.5-sdk/linux32
-mv nwjs-sdk-0.46.5-linux-arm/ cache/0.44.5-sdk/linux32
+mv nwjs-sdk-v0.46.5-linux-arm/ cache/0.44.5-sdk/linux32
 
 # And remove the download
 rm v0.46.5.tar.gz
