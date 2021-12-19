@@ -16,8 +16,8 @@
 
 ### Windows:
 Download and install:
-  * **Latest release**: check [popcorntime.app](https://linkify.me/ynBfrDa) or the repo's [releases page](https://linkify.me/ynBfrDa)
-  * Or **latest dev build (for testers)**: check the [latest successful build on ci.popcorntime.app](https://linkify.me/ynBfrDa)
+  * **Latest release**: check [popcorntime.app](https://linkify.me/Gk73sPQ) or the repo's [releases page](https://linkify.me/Gk73sPQ)
+  * Or **latest dev build (for testers)**: check the [latest successful build on ci.popcorntime.app](https://linkify.me/Gk73sPQ)
 
 
 ### MacOS:
