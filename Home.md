@@ -8,6 +8,6 @@
 
 * #### [Git Workflow](https://github.com/popcorn-official/popcorn-desktop/wiki/Git-Workflow)
 
-* #### [Fix Crashing On MacOS](https://github.com/popcorn-official/popcorn-desktop/wiki/Fix-Crashing-On-MacOS-12)
+* #### [Fix Crashing On macOS](https://github.com/popcorn-official/popcorn-desktop/wiki/Fix-Crashing-On-MacOS-12)
 
 * #### [Raspberry Support](https://github.com/popcorn-official/popcorn-desktop/wiki/Run-on-Raspberry-Pi-4)
