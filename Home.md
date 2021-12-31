@@ -10,6 +10,6 @@
 
 * #### [Fix Crashing On macOS](https://github.com/popcorn-official/popcorn-desktop/wiki/Fix-Crashing-On-MacOS-12)
 
-* #### [Raspberry Support](https://github.com/popcorn-official/popcorn-desktop/wiki/Run-on-Raspberry-Pi-4)
-
 * #### [Setting up Socks5 Proxy in Linux](https://github.com/popcorn-official/popcorn-desktop/wiki/Setting-up-Socks5-Proxy-in-Linux)
+
+* #### [Raspberry Support](https://github.com/popcorn-official/popcorn-desktop/wiki/Run-on-Raspberry-Pi-4)
