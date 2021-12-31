@@ -1,6 +1,4 @@
-# Fix PopCorn-Time Crashing On MacOS 12^
-
-## Before we start, you can watch the video [here](https://youtu.be/3IZid6lBMJM), or follow my instructions
+#### Before we start, you can watch the video [here](https://youtu.be/3IZid6lBMJM), or follow my instructions
 
 As many of you guys know, when you try to open the app on MacOS 12 and over, it closes instantly (crashes).
 
