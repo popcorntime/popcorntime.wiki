@@ -20,10 +20,6 @@ It might be that OpenSubtitles.org is having issues or doing maintenance. If the
 * ### VPN prompt  
 This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in the Settings. If you have your own VPN it will still work with the app.
 
-* ### Socks5 proxy settings over Linux
-
-If the the  proxy settings does not work in your linux distribution, you could try configure your socks5 proxy, then use any available editor such as vim or nano to edit the "/usr/share/applications/popcorntime.desktop" file，Add "--proxy-server="socks5://127.0.0.1:1080" %U" at the end of the "Exec=popcorntime" line
-
 ***
 
 Sources:
