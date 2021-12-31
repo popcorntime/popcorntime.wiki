@@ -1,5 +1,3 @@
-# FAQ
-
 * ### (!) Important Notice  
 **The official website, the forum site, the dev builds site and the API have all been taken down due to the recent legal issues but there is now a workaround with official builds for all OS hosted at http://popcorn-ru.tk/build/**  
 &nbsp;  
