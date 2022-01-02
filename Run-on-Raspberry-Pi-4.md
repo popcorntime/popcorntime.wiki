@@ -50,3 +50,9 @@ sudo gulp run
 There are, obviously, a bunch of caveats: the client seems to be very slow. Connecting to peers is slow as well. And for some reason in full screen the UI sometimes doesn't seem to be fading out. But I'm sure that the programmers would be able to iron out these problems.
 
 Enjoy
+
+***
+
+Sources:
+
+* [@MarByteBeep](https://github.com/MarByteBeep)
