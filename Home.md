@@ -6,7 +6,7 @@
 
 * #### [FAQ](https://github.com/popcorn-official/popcorn-desktop/wiki/FAQ)
 
-* #### [Fix Crashing On macOS](https://github.com/popcorn-official/popcorn-desktop/wiki/Fix-Crashing-On-MacOS-12)
+* #### [Fix crashing on macOS ^12](https://github.com/popcorn-official/popcorn-desktop/wiki/Fix-crashing-on-macOS-%5E12)
 
 * #### [Setting up Socks5 Proxy in Linux](https://github.com/popcorn-official/popcorn-desktop/wiki/Setting-up-Socks5-Proxy-in-Linux)
 
