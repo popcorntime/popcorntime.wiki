@@ -4,7 +4,7 @@
 **First step for any issue is to make sure you are running the latest official version,** if you are not, or just aren't sure, you can find it at https://popcorn-time.ga/build/ (currently version 0.4.7 for desktop and version 0.3.5 for Android and AndroidTV). There are also other apps using the same name, if your app looks like [**this**](https://i.redd.it/j60xy6g1yz471.png) or [**this**](https://i.redd.it/vtsyf95tol371.jpg) or [**this**](https://i.redd.it/c7pfekzapav81.jpg), shows popups or asks for money its not our version. Download the official app or find support for your app on its own forum/site/subreddit.
 
 * ### Movies / Series / Anime list not loading  
-Go to Settings, find the API server section and select one of the suggested APIs from the popup menu that is displayed when you click a Custom API field then restart the app when prompted. If after changing the API you get the following message "The remote movies API failed to respond, please check (chosen API link) and try again later" then try and open the link directly in your browser. If it doesn't open then your ISP is probably blocking so you'll need to try the app with a VPN. If you know of any other compatible APIs they will also work. To change back to the default API just clear the relevant textbox and restart the app again. (*unfortunately there are no known compatible Anime APIs at the moment. If one exists in the future, or support is added for an existing but not compatible one, it will be added here as well as in the suggested API list in the app)
+Go to Settings, find the API server section and select one of the suggested APIs from the popup menu that is displayed when you click a Custom API field then restart the app when prompted. If after changing the API you get the following message "The remote movies API failed to respond, please check (*chosen API link*) and try again later" then try and open the link directly in your browser. If it doesn't open then your ISP is probably blocking so you'll need to try the app with a VPN. If you know of any other compatible APIs they will also work. To change back to the default API just clear the relevant textbox and restart the app again. (*unfortunately there are no known compatible Anime APIs at the moment. If one exists in the future, or support is added for an existing but not compatible one, it will be added here as well as in the suggested API list in the app)
 
 * ### Movie / Series / Anime unavailable  
 Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series then search for a full season torrent instead of individual episodes, they are usually better seeded.
@@ -17,6 +17,9 @@ It might be that OpenSubtitles.org is having issues or doing maintenance. If the
 
 * ### VPN prompt  
 This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in the Settings. If you have your own VPN it will still work with the app.
+
+* ### Website not loading
+Some ISPs may block our website, if you cant access https://popcorn-time.ga/ try http://popcornsayzvav2ouwl2iussmgcmfw6wuat7gnoldwfjupfcea5tnyad.onion/ instead.
 
 ***
 
