@@ -19,7 +19,7 @@ sudo npm install yarn -g
 sudo npm install gulp -g
 
 # Fetch the repo
-git clone -b v0.4.6 https://github.com/popcorn-official/popcorn-desktop.git
+git clone -b v0.4.8 https://github.com/popcorn-official/popcorn-desktop.git
 cd popcorn-desktop
 
 # And run installer
@@ -30,7 +30,7 @@ gulp build
 
 # This release doesn't have arm support for nw.js. So we also need to download those libraries. 
 # Fortunately those can be found here: https://github.com/LeonardLaszlo/nw.js-armv7-binaries 
-# Use v0.46.5, as that one closest matches the version in the 0.4.6 release
+# Use v0.46.5, as that one closest matches the version in the 0.4.8 release
 wget -c https://github.com/LeonardLaszlo/nw.js-armv7-binaries/releases/download/v0.46.5/v0.46.5.tar.gz
 
 # Extract `chrome sdk` dist
