@@ -1,4 +1,6 @@
-#### **Before we start, you can watch the video [here](https://youtu.be/3IZid6lBMJM), or follow my instructions**
+#### **Before we start, you can watch the video [here](https://youtu.be/3IZid6lBMJM), or follow my instructions.**
+
+# NOT FOR APPLE ARM CHIPS (M1, M2)
 
 As many of you guys know, when you try to open the app on macOS ^12 (Monterey), it closes instantly (crashes).
 
@@ -8,7 +10,7 @@ As many of you guys know, when you try to open the app on macOS ^12 (Monterey), 
 
 * Before we start, you need to download [brew](https://brew.sh/) and, [nodejs](https://nodejs.org/en/). **You also need adminstrative permissions on your mac.**
 
-1. Open the terminal. This can be found under appilications then utilities. (./Applications/Utilities/terminal.app)
+1. Open the terminal. This can be found under applications then utilities. (./Applications/Utilities/terminal.app)
 
 2. In terminal, type "`brew tap popcorn-official/popcorn-desktop https://github.com/popcorn-official/popcorn-desktop.git`", then press enter. It should install PopCorn-Time. _If you get `zsh: command not found: brew` install what I mentioned above. _
 
@@ -18,7 +20,7 @@ As many of you guys know, when you try to open the app on macOS ^12 (Monterey), 
 
 5. Right Click (ctrl + click) then go to "open with" then press textedit. 
 
-6. Find `nwVersion` and replace the line with `const nwVersion = '0.55.0`
+6. Find `const nwVersion = '0.<40>'` and replace the line with `const nwVersion = '0.55.0`
 
 7. Scroll down the code and find `manifestUrl:` and `downloadUrl:` And remove the lines.
 
@@ -38,4 +40,7 @@ As many of you guys know, when you try to open the app on macOS ^12 (Monterey), 
 
 15. In the folder you opened (in step 4) go to `./build/Popcorn-Time/Osx64` and drag the file you downloaded into it. If it asks you to replace, press yes.
 
-16. Open the app, it should lanch just fine.
+16. Open the app, it should launch just fine.
+
+
+Audio codecs only work for some movies. 
