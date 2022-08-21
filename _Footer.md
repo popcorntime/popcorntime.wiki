@@ -1,2 +1,2 @@
 **&#10090;&#10071;&#10091; Notice**  
-Since some won't stop defacing the Wiki and adding bogus info and many times dangerous links in an effort to misdirect users, it will, for now at least, remain locked for public edit. <u>If anyone wants to edit or add a page notify someone that has access (e.g a contributor) to unlock it for you.</u>
+Since some won't stop defacing the Wiki and adding bogus info and many times dangerous links in their effort to misdirect users, it will, for now at least, remain locked for public edit. <u>If anyone wants to edit or add a page notify someone that has access (e.g a contributor) to unlock it for you.</u>
