@@ -1,4 +1,4 @@
-* ### (!) Important Notice  
+* ### &#10071; <u>Important Notice</u>  
 **The official website (.app), the forum site, the dev builds site and the API have all been taken down due to legal issues however there is a workaround with official builds for all OS hosted at https://popcorn-time.ga/build/**  
 &nbsp;  
 **First step for any issue is to make sure you are running the latest official version,** if you are not, or just aren't sure, you can find it at https://popcorn-time.ga/build/ (currently version 0.4.8 for desktop and version 0.3.6 for Android and AndroidTV). There are also other apps using the same name, if your app looks like [**this**](https://i.redd.it/j60xy6g1yz471.png) or [**this**](https://i.redd.it/vtsyf95tol371.jpg) or [**this**](https://i.redd.it/c7pfekzapav81.jpg), shows popups or asks for money its not our version. Download the official app or find support for your app on its own forum/site/subreddit.
