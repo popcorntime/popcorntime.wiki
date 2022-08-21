@@ -1,1 +1,1 @@
-Welcome to the Popcorn Time wiki!
+Welcome to the Popcorn Time Wiki!
