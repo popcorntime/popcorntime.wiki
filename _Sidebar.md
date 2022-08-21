@@ -1,1 +1,1 @@
-Welcome to the Popcorn Time Wiki!
+[Welcome to the Popcorn Time Wiki!](https://github.com/popcorn-official/popcorn-desktop/wiki/)
