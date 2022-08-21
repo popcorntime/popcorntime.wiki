@@ -20,9 +20,3 @@ This is only a reminder / advert to use a VPN which can be removed by unchecking
 
 * ### Website not loading
 Some ISPs may block the website, if you cant access https://popcorn-time.ga/ try http://popcornsayzvav2ouwl2iussmgcmfw6wuat7gnoldwfjupfcea5tnyad.onion/ instead.
-
-***
-
-Sources:
-
-* https://www.reddit.com/r/PopCornTimeApp/wiki/faq
