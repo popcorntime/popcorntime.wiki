@@ -1,2 +1,2 @@
-**&#10071; <u>Important Notice**</u>  
+**(&#10071;) Important Notice**  
 Since some people wont stop defacing the Wiki and keep adding bogus info and many times dangerous links trying to scam users, it will, for now at least, remain locked for public edit. <u>If anyone wants to edit or add a page notify someone that has access (e.g a contributor) to unlock it for you.</u>
