@@ -12,7 +12,7 @@ Use the search function in the Torrent Collection page. You can also copy/paste 
 * ### Download not starting / stays on connecting  
 If the movie/episode has good health (green dot) then something is blocking the connection. It might be something locally on your system/network or it might be your ISP in which case you might need a VPN. If you already have a VPN make sure you are connected to a server that supports p2p. If the movie/episode has bad health (red dot) then use the Torrent Collection as detailed above. You could also try enabling 'Protocol Encryption' in the settings, it will allow you to connect to more peers (any that also use PE/MSE) but might also result in increased CPU usage and/or UI lag spikes.
 
-* ### Doesn't fetch subtitles at all  
+* ### No subtitles for everything  
 If you have already created an OpenSubtitles.org account and connected it to Popcorn Time it might be that OpenSubtitles is having issues or doing maintenance. If the issue persists check your connection to their website and XMLRPC API urls.
 
 * ### VPN prompt  
