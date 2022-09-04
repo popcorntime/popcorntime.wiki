@@ -19,4 +19,4 @@ It might be that OpenSubtitles.org is having issues or doing maintenance. If the
 This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in the Settings. If you have your own VPN it will still work with the app.
 
 * ### Website not loading
-Some ISPs may block the website, if you cant access https://popcorn-time.ga/ try http://popcornsayzvav2ouwl2iussmgcmfw6wuat7gnoldwfjupfcea5tnyad.onion/ instead.
+Some ISPs may block the website. First make sure it's online by checking it with a service like 'Down for Everyone or Just Me' then if it is and the issue is an ISP block use a DNS change or a VPN to bypass it.
