@@ -13,10 +13,10 @@ Use the search function in the Torrent Collection page. You can also copy/paste 
 If the movie/episode has good health (green dot) then something is blocking the connection. It might be something locally on your system/network or it might be your ISP in which case you might need a VPN. If you already have a VPN make sure you are connected to a server that supports p2p. If the movie/episode has bad health (red dot) then use the Torrent Collection as detailed above. You could also try enabling 'Protocol Encryption' in the settings, it will allow you to connect to more peers (any that also use PE/MSE) but might also result in increased CPU usage and/or UI lag spikes.
 
 * ### Doesn't fetch subtitles at all  
-It might be that OpenSubtitles.org is having issues or doing maintenance. If they are not or if this continues for an extended amount of time, or if you just want, you could try creating an OpenSubtitles account and connecting with it in Popcorn Time's settings. It should solve some issues an unregistered user might have.
+If you have already created an OpenSubtitles.org account and connected it to Popcorn Time it might be that OpenSubtitles is having issues or doing maintenance. If the issue persists check your connection to their website and XMLRPC API urls.
 
 * ### VPN prompt  
 This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in the Settings. If you have your own VPN it will still work with the app.
 
 * ### Website not loading
-Some ISPs may block the website. First make sure it's online by checking it with a service like 'Down for Everyone or Just Me' then if it is and the issue is an ISP block use a DNS change or a VPN to bypass it.
+Some ISPs may block the website. Make sure it's online by checking it with a service like 'Down for Everyone or Just Me' and if it is and the issue is an ISP block use a DNS change or a VPN to bypass it.
