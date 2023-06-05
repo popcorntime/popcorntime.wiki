@@ -1,5 +1,5 @@
 * ### &#10090; ! &#10091;&nbsp;&nbsp;Important Notice  
-**The official website (.app), the forum site, the dev builds site and the API have all been taken down due to legal issues however there is a workaround with official builds for all OS hosted at [popcorn-time.ga/build/](https://popcorn-time.ga/build/)**  
+**The official website (.app), the forum site, the dev builds site and the API have all been taken down due to legal issues however there is a workaround with official builds for all OS hosted at [shows.cf/build/](https://shows.cf/build/)**  
 
 **First step for any issue is to make sure you are running the latest official version** (currently version 0.4.9 for desktop and version 0.3.6 for Android and AndroidTV)  
 
