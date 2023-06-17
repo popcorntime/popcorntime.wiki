@@ -17,8 +17,5 @@ If the movie/episode has good health (green dot) then something is blocking the 
 * ### No subtitles for everything  
 If you have already created an OpenSubtitles.org account and connected it to Popcorn Time it might be that OpenSubtitles is having issues or doing maintenance. If the issue persists check your connection to their website and XMLRPC API urls.
 
-* ### VPN prompt  
-This is only a reminder / advert to use a VPN which can be removed by unchecking 'Enable VPN' in the Settings. If you have your own VPN it will still work with the app.
-
 * ### Website not loading
 Some ISPs may block the website. Make sure it's online by checking it with a service like 'Down for Everyone or Just Me' and if it is and the issue is an ISP block use a DNS change or a VPN to bypass it.
