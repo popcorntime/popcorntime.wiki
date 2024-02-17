@@ -1,7 +1,5 @@
 * ### &#10090; ! &#10091;&nbsp;&nbsp;Important Notice  
-**The official website (.app), the forum site, the dev builds site and the API have all been taken down due to legal issues however there is a workaround with official builds for all OS hosted at [popcorn-time.site](https://popcorn-time.site)**  
-
-**First step for any issue is to make sure you are running the latest official version** (currently version 0.4.9 for desktop and version 0.3.6 for Android and AndroidTV)  
+**First step for any issue is to make sure you are running the latest official version** (currently version 0.5.0 for desktop and version 0.3.6 for Android and AndroidTV)  
 
 **There are also other apps using the same name,** if your app shows popups or asks for money its not our version. Download the official app or find support for your app on its own forum/site/repo/subreddit.
 
