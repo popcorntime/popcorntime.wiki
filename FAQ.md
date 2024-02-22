@@ -3,17 +3,36 @@
 
 **There are also other apps using the same name,** if your app shows popups or asks for money its not our version. Download the official app or find support for your app on its own forum/site/repo/subreddit.
 
+* ### Website not loading  
+Some ISPs may block the website url. Make sure it's currently online by checking with a service like 'Down for Everyone or Just Me' and if it is the issue is most likely an ISP block. Use a DNS change or a VPN to bypass it.
+
+* ### Which installer to choose  
+Find the installer(s) suitable for your Operating System and architecture (32/64bit) then ones with filenames ending in `-0.44.5` run on the old NW.js version (0.44.5) while the ones without it run on the new NW.js version (0.82.0). If after narrowing it down using the above there are still multiple available installers you can choose whichever you prefer/works best for you since only the installation method will differ and they will otherwise produce the same result.
+
+* ### What is NW.js and the different versions  
+NW.js is the application runtime Popcorn Time runs on. Its basically Chromium and Node.js combined so in terms of using this app you can think of Popcorn Time as a big locally hosted website which is where Chromium comes in, its the browser and which also includes a lot of modules doing all the necessary stuff a simple website and a browser couldn't otherwise do and is where Node.js comes in.  
+
+A newer version of NW.js means newer Chromium and Node.js versions and all that entails. (you can check their own changelogs for specific changes between versions but like most software the general rule is that newer is better). Adding to that some Operating Systems will have issues even running some versions, either because the OS is new and the NW.js version is too old (e.g the latest macOS versions and version 0.44.5) or because the NW.js version is new and the OS is too old with support for it dropped at some point (e.g Windows 8 and earlier and version 0.82.0). In these instances it comes down to getting the one that supports your OS.
+
+* ### Popcorn Time not starting  
+If you've already selected the correct installer(s) as detailed above, try clean installing the app. You can do so by first uninstalling any previous installations then deleting any folders/files that might be left behind. (*you can backup your settings/bookmarks/watched databases and restore them later after the issue is resolved).  
+
+Also, for now if you are running a macOS arm build, due to the way they are produced you need to manually remove the quarantine flag by doing `xattr -cr /path/to/application.app` before running the app. (open issue at [#2762](https://github.com/popcorn-official/popcorn-desktop/issues/2762))
+
+* ### Popcorn Time has weird issues  
+Try flushing your databases. You can do so from the settings page or by manually deleting the database files. (*if you want you can first backup them then if the issue is resolved selectively restore them until you find what caused it). If the issue isn't resolved by this check the previous section about clean installing. If the above still don't solve the issue check the 'Issues' section of the github repo and if there isn't a relevant issue there, if you want create one with any available information so that others can also try to replicate it and see if its a widespread issue with the app that needs attention.
+
 * ### Movies / Series / Anime list not loading  
-Go to Settings, find the API server section and select one of the suggested APIs from the popup menu that is displayed when you click a Custom API field then restart the app when prompted. If after changing the API you get the following message "The remote movies API failed to respond, please check (*chosen API link*) and try again later" then try and open the link directly in your browser. If it doesn't open then your ISP is probably blocking so you'll need to try the app with a VPN. If you know of any other compatible APIs they will also work.
+In the Settings, find the API server section and make sure the API list that popups when you press the relevant field is updated with the latest working API urls. You can do this either by enabling the automatic update, manually updating it, or just adding the urls in. After that just select them and restart the app when prompted. If after doing this you still get a "The remote movies API failed to respond.." error try and open the urls directly in your browser. If they still wont load the issue is most likely an ISP block. Use a DNS change or a VPN to bypass it.
 
 * ### Movie / Series / Anime unavailable  
-Use the search function in the Torrent Collection page. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series then search for a full season torrent instead of individual episodes, they are usually better seeded.
+Use the search function in the Torrent Collection tab. You can also copy/paste or drag/drop magnet/torrent links from other sites in the app. If it's a series try searching for a full season torrent instead of individual episodes, they are usually better seeded.
 
-* ### Download not starting / stays on connecting  
-If the movie/episode has good health (green dot) then something is blocking the connection. It might be something locally on your system/network or it might be your ISP in which case you might need a VPN. If you already have a VPN make sure you are connected to a server that supports p2p. If the movie/episode has bad health (red dot) then use the Torrent Collection as detailed above. You could also try enabling 'Protocol Encryption' in the settings, it will allow you to connect to more peers (any that also use PE/MSE) but might also result in increased CPU usage and/or UI lag spikes.
+* ### Download not starting  
+If the movie/episode has good health (green health dot) then something is blocking the connection. It might be something locally on your system/network or it might be your ISP in which case you might need a VPN. If you already have a VPN make sure you are connected to a server that supports p2p. If the movie/episode has bad health (red health dot) then use the 'more..' function or the Torrent Collection tab as detailed above. You could also try enabling 'Protocol Encryption' in the settings, it will allow you to connect to more peers (any that also use PE/MSE) but might also result in increased CPU usage and/or UI lag spikes.
 
-* ### No subtitles for everything  
-If you have already created an OpenSubtitles.org account and connected it to Popcorn Time it might be that OpenSubtitles is having issues or doing maintenance. If the issue persists check your connection to their website and XMLRPC API urls.
+* ### No subtitles
+If you have already created an OpenSubtitles.org account and connected it to Popcorn Time, and still nothing has subtitles it might be that OpenSubtitles is having issues or doing maintenance. If the issue persists check your connection to their website and REST API urls.
 
-* ### Website not loading
-Some ISPs may block the website. Make sure it's online by checking it with a service like 'Down for Everyone or Just Me' and if it is and the issue is an ISP block use a DNS change or a VPN to bypass it.
+* ### No sound with the build-in player  
+Unfortunately since NW.js doesn't support proprietary codecs and the added available prebuild libraries don't include a few commonly used audio codecs you might run into this issue if using the new NW.js build. (the old version overcomes this by being a custom compiled build using scripts and a process that cant for now be replicated for the new version, open issue at [#2062](https://github.com/popcorn-official/popcorn-desktop/issues/2062)). To overcome this you can use a supported external player (e.g VLC, list of all supported players by pressing the '?' icon in the dropdown menu next to the 'Watch now' button in the app) or find a different video/torrent that the audio will play (e.g change the quality, use the 'more..' function, or the Torrent Collection tab) or ultimately if you just prefer using the build-in player without having to deal with this issue at all use the old NW.js build of the app.
