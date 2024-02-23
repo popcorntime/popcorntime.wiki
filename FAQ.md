@@ -4,7 +4,7 @@
 **There are also other apps using the same name,** if your app shows popups or asks for money its not our version. Download the official app or find support for your app on its own forum/site/repo/subreddit.  
 
 <details>
-<summary>&nbsp;<b>What is Popcorn Time / how does it work</b></summary>  
+<summary>&nbsp;<b>What is Popcorn Time and how does it work ?</b></summary>  
 Popcorn Time is a multi-platform, free software BitTorrent client that includes an integrated media player. It doesn't host any content itself, instead it streams video content through torrents with the content and metadata being provided by various third-party providers/APIs. This basically means that you download small parts of the content from another user's computer, while sending the parts you already downloaded to someone else. Then, you can watch those parts, while the next ones are being downloaded in the background. This exchange allows the content to stay healthy. Once the movie is fully downloaded, you continue to send parts to other users until you stop or remove that torrent and, unless set otherwise, everything is deleted when you exit the app.
 </details>
  
@@ -15,12 +15,12 @@ Some ISPs may block the website url. Make sure it's currently online by checking
 </details>
 
 <details>
-<summary>&nbsp;<b>Which installer to choose</b></summary>
+<summary>&nbsp;<b>Which installer to choose ?</b></summary>
 Find the installer(s) suitable for your Operating System and architecture (32/64bit) then ones with filenames ending in `-0.44.5` run on the old NW.js version (0.44.5) while the ones without it run on the new NW.js version (0.82.0). If after narrowing it down using the above there are still multiple available installers you can choose whichever you prefer/works best for you since only the installation method will differ and they will otherwise produce the same result.
 </details>
 
 <details>
-<summary>&nbsp;<b>What is NW.js and its different versions</b></summary>
+<summary>&nbsp;<b>What is NW.js and its different versions ?</b></summary>
 NW.js is the application runtime Popcorn Time runs on. Its basically Chromium and Node.js combined so in terms of using this app you can think of Popcorn Time as a big locally hosted website which is where Chromium comes in, its the browser and which also includes a lot of modules doing all the necessary stuff a simple website and a browser couldn't otherwise do and is where Node.js comes in.  
 
 A newer version of NW.js means newer Chromium and Node.js versions and all that entails. (you can check their own changelogs for specific changes between versions but like most software the general rule is that newer is better). Adding to that some Operating Systems will have issues even running some versions, either because the OS is new and the NW.js version is too old (e.g the latest macOS versions and version 0.44.5) or because the NW.js version is new and the OS is too old with support for it dropped at some point (e.g Windows 8 and earlier and version 0.82.0). In these instances it comes down to getting the one that supports your OS. Other than this though, the NW.js version they run on, both new and old NW.js builds are the otherwise the same and have the same features, functions and options.
