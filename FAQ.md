@@ -8,7 +8,7 @@
 
 <details><summary>&nbsp;<b>What is Popcorn Time and how does it work ?</b></summary>
 
-Popcorn Time is a multi-platform, free software BitTorrent client that includes an integrated media player. It doesn't host any content itself, instead it streams video content through torrents with the content and metadata being provided by various third-party providers/APIs. This basically means that you download small parts of the content from another user's computer, while sending the parts you already downloaded to someone else. Then, you can watch those parts, while the next ones are being downloaded in the background. This exchange allows the content to stay healthy. Once the movie is fully downloaded, you continue to send parts to other users until you stop or remove that torrent and, unless set otherwise, everything is deleted when you exit the app.
+Popcorn Time is a multi-platform, free software BitTorrent client that includes an integrated media player. It doesn't host any content itself, instead it streams video content through torrents with the content and metadata being provided by various third-party providers/APIs. This basically means that you download small parts of the content from another user while sending the parts you already downloaded to someone else. Then, you can watch those parts, while the next ones are being downloaded in the background. This exchange allows the content to stay healthy. Once the movie is fully downloaded, you continue to send parts to other users until you stop or remove that torrent and, unless set otherwise, everything is deleted when you exit the app.
 </details>
 
 <details><summary>&nbsp;<b>Website not loading</b></summary>
