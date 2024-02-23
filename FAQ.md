@@ -70,7 +70,7 @@ If you have already created an OpenSubtitles.org account and connected it to Pop
 
 <details><summary>&nbsp;<b>No sound using the build-in player</b></summary>
 
-Unfortunately since NW.js doesn't support proprietary codecs and the added available prebuild libraries don't include a few commonly used audio codecs you might run into this issue if using the new NW.js build. The old version overcomes this by being a custom compiled build using scripts and a process that cant for now be replicated for the new version (open issue at [#2062](https://github.com/popcorn-official/popcorn-desktop/issues/2062)).  
+Unfortunately since NW.js doesn't support proprietary codecs and the added available prebuild libraries don't include a few commonly used audio codecs you might run into this issue if using the new NW.js build. The old version overcomes this by being a custom compiled build using scripts and a process that cant for now be replicated for the new one (open issue [#2062](https://github.com/popcorn-official/popcorn-desktop/issues/2062)).  
 
 Some workarounds include using a supported external player (e.g VLC, list of all supported players by pressing the `?` icon in the dropdown menu next to the 'Watch now' button in the app), finding a different video/torrent that the audio will play (e.g change the quality, use the 'more..' function, or the Torrent Collection tab) or ultimately if you just prefer using the build-in player without having to deal with this issue at all use the old NW.js build of the app.
 </details>
