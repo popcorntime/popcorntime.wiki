@@ -1,1 +1,1 @@
-* &nbsp;Anyone wanting to add/edit a wiki page please notify someone with access (e.g a collaborator) to unlock it for you.
+* Anyone wanting to add/edit a wiki page please notify someone with access (e.g a collaborator) to unlock it for you.
