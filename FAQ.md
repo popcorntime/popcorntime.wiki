@@ -41,7 +41,7 @@ Also, for now if you are running a macOS arm build, depending on your download m
 
 Try flushing your databases. You can do so from the settings page or by manually deleting the database files. (if you want you can first backup them then if the issue is resolved selectively restore them until you find what caused it). If the issue isn't resolved by this check the previous section about clean installing.  
 
-If the above still don't resolve the issue check the 'Issues' section of the github repo to see if there is a relevant open issue there and if there isn't one if you want, create one with any available information so that others can also try to replicate it and determine if its a widespread issue with the app that needs attention.
+If the above still don't resolve the issue check the 'Issues' section of the GitHub repo to see if there is a relevant open issue there and if there isn't one if you want, create one with any available information so that others can also try to replicate it and determine if its a widespread issue with the app that needs attention.
 </details>
 
 <details><summary>&nbsp;<b>Movies / Series / Anime list not loading</b></summary>
@@ -65,7 +65,7 @@ If the movie/episode has bad health (red health dot) then use the 'more..' funct
 
 <details><summary>&nbsp;<b>No subtitles</b></summary>
 
-If you have already created an OpenSubtitles.org account and connected it to Popcorn Time and still nothing has subtitles it might be that OpenSubtitles is having some issues or doing maintenance. If the issue persists check your connection to their website and REST API urls.
+If you have already created an OpenSubtitles.org account and connected it to Popcorn Time and still nothing has subtitles it might be that OpenSubtitles is having some issues or doing maintenance. If it persists check your connection to their website and REST API urls.
 </details>
 
 <details><summary>&nbsp;<b>No sound using the build-in player</b></summary>
