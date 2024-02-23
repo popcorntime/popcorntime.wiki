@@ -2,6 +2,6 @@ If the the  proxy option does not work in your Linux distribution, you could try
 
 &nbsp;
 
-* Sources: [@kindusmithkindu](https://github.com/kindusmithkindu)
+*Source(s)*: [@kindusmithkindu](https://github.com/kindusmithkindu)
 
 ***
