@@ -23,7 +23,7 @@ Some ISPs may block the website url. Make sure it's currently online by checking
 Find the installer(s) suitable for your Operating System and architecture (32/64bit) then ones with filenames ending in `-0.44.5` run on the old NW.js version (0.44.5) while the ones without it run on the new NW.js version (0.82.0). If after narrowing it down using the above there are still multiple available installers you can choose whichever you prefer/works best for you since only the installation method differs and they will otherwise produce the same result.
 </details>
 
-<details><summary>&nbsp;<b>What is NW.js and its different versions ?</b></summary>
+<details><summary>&nbsp;<b>What is NW.js and the different versions ?</b></summary>
 
 NW.js is the application runtime Popcorn Time runs on. Its basically Chromium and Node.js combined so in terms of using this app you can think of Popcorn Time as a big locally hosted website which is where Chromium comes in, its the browser and which also includes a lot of modules doing all the necessary stuff a simple website and a browser couldn't otherwise do and is where Node.js comes in.
 
