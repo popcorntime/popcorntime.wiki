@@ -77,7 +77,7 @@ Some workarounds include using a supported external player (e.g VLC, list of all
 
 <details><summary>&nbsp;<b>Which external players are supported ?</b></summary>
 
-Popcorn Time currently supports VLC, Fleex player, MPlayer, MPlayerX, MPlayer OSX Ext., IINA, Bomi, mpv, mpv.net, MPC-HC, MPC-BE, SMPlayer, BSPlayer &  PotPlayer.  
+Popcorn Time currently supports VLC, Fleex player, MPlayer, MPlayerX, MPlayer OSX Ext., IINA, Bomi, mpv, mpv.net, MPC-HC, MPC-BE, SMPlayer, BSPlayer & PotPlayer.  
 
 There is also support for Chromecast, AirPlay* & DLNA devices (open issue [#1433](https://github.com/popcorn-official/popcorn-desktop/issues/1433))
 </details>
