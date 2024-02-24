@@ -75,4 +75,11 @@ Unfortunately since NW.js doesn't support proprietary codecs and the added avail
 Some workarounds include using a supported external player (e.g VLC, list of all supported players by pressing the `?` icon in the dropdown menu next to the 'Watch now' button in the app), finding a different video/torrent that the audio will play (e.g change the quality, use the 'more..' function, or the Torrent Collection tab) or ultimately if you just prefer using the build-in player without having to deal with this issue at all use the old NW.js build of the app.
 </details>
 
+<details><summary>&nbsp;<b>Which external players are supported ?</b></summary>
+
+Popcorn Time currently supports VLC, Fleex player, MPlayer, MPlayerX, MPlayer OSX Ext., IINA, Bomi, mpv, mpv.net, MPC-HC, MPC-BE, SMPlayer, BSPlayer &  PotPlayer.  
+
+There is also support for Chromecast, AirPlay* & DLNA devices (open issue [#1433](https://github.com/popcorn-official/popcorn-desktop/issues/1433))
+</details>
+
 ***
