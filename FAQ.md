@@ -65,7 +65,7 @@ If the movie/episode has bad health (red health dot) then use the 'more..' funct
 
 <details><summary>&nbsp;<b>No subtitles</b></summary>
 
-If you have already created an OpenSubtitles.org account and connected it to Popcorn Time and still nothing has subtitles it might be that OpenSubtitles is having some issues or doing maintenance. If it persists check your connection to their website and REST API urls.
+If you have already created an [OpenSubtitles.org](https://www.opensubtitles.org/) account and connected it to Popcorn Time and still nothing has subtitles it might be that they are having some issues or doing maintenance. If it persists check your connection to their website and REST API urls.
 </details>
 
 <details><summary>&nbsp;<b>No sound using the build-in player</b></summary>
