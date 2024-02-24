@@ -1,6 +1,6 @@
 ### &#10090; ! &#10091;&nbsp;&nbsp;Important Notice
 
-**First step for any issue is to make sure you are running the latest official version** (currently version 0.5.0 for desktop and version 0.3.6 for Android and AndroidTV)
+**First step for any issue is to make sure you are running the latest official version** (currently version [0.5.0](https://github.com/popcorn-official/popcorn-desktop/releases) for desktop and version [0.3.6](https://github.com/popcorn-official/popcorn-android/releases) for Android and AndroidTV)
 
 **There are also other apps using the same name,** if your app shows popups or asks for money its not our version. Download the official app or find support for your app on its own forum/site/repo/subreddit.
 
