@@ -20,14 +20,14 @@ Some ISPs may block the website url. Make sure it's currently online by checking
 
 <details><summary>&nbsp;<b>Which installer to choose ?</b></summary>
 
-Find the installer(s) suitable for your Operating System and architecture (32/64bit) then ones with filenames ending in `-0.44.5` run on the old NW.js version (0.44.5) while the ones without it run on the new NW.js version (0.82.0). If after narrowing it down using the above there are still multiple available installers you can choose whichever you prefer/works best for you since only the installation method differs and they will otherwise produce the same result.
+Find the installer(s) suitable for your Operating System and architecture (32/64bit) then ones with filenames ending in `-0.44.5` run on the old NW.js version (0.44.5) while the ones without it run on the new NW.js version (0.85.0). If after narrowing it down using the above there are still multiple available installers you can choose whichever you prefer/works best for you since only the installation method differs and they will otherwise produce the same result.
 </details>
 
 <details><summary>&nbsp;<b>What is NW.js and the different versions ?</b></summary>
 
 NW.js is the application runtime Popcorn Time runs on. Its basically Chromium and Node.js combined so in terms of using this app you can think of Popcorn Time as a big locally hosted website which is where Chromium comes in, its the browser and which also includes a lot of modules doing all the necessary stuff a simple website and a browser couldn't otherwise do and is where Node.js comes in.
 
-A newer version of NW.js means newer Chromium and Node.js versions and all that entails. (you can check their own changelogs for specific changes between versions but like most software the general rule is that newer is better). Adding to that some Operating Systems will have issues even running some versions, either because the OS is new and the NW.js version is too old (e.g the latest macOS versions and version 0.44.5) or because the NW.js version is new and the OS is too old with support for it dropped at some point (e.g Windows 8 and earlier and version 0.82.0). In these instances it comes down to getting the one that supports your OS. Other than this though, the NW.js version they run on, both new and old NW.js builds are otherwise the same and have the same features, functions and options.
+A newer version of NW.js means newer Chromium and Node.js versions and all that entails. (you can check their own changelogs for specific changes between versions but like most software the general rule is that newer is better). Adding to that some Operating Systems will have issues even running some versions, either because the OS is new and the NW.js version is too old (e.g the latest macOS versions and version 0.44.5) or because the NW.js version is new and the OS is too old with support for it dropped at some point (e.g Windows 8 and earlier and version 0.85.0). In these instances it comes down to getting the one that supports your OS. Other than this though, the NW.js version they run on, both new and old NW.js builds are otherwise the same and have the same features, functions and options.
 </details>
 
 <details><summary>&nbsp;<b>Popcorn Time not starting</b></summary>
