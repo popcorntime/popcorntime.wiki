@@ -34,7 +34,7 @@ A newer version of NW.js means newer Chromium and Node.js versions and all that 
 
 If you've already selected the correct installer(s) as detailed above, try clean installing the app. You can do so by first uninstalling any previous installations then deleting any folders/files that might be left behind. (you can backup your settings/bookmarks/watched databases and restore them later after the issue is resolved).
 
-Also, for now if you are running a macOS arm build, depending on your download method due to the way they are produced you might need to manually remove the quarantine flag with `xattr -cr /path/to/application.app` (open issue [#2762](https://github.com/popcorn-official/popcorn-desktop/issues/2762))
+Also, for now if you are running a macOS arm build, depending on your download method due to the way they are produced you might need to manually remove the quarantine flag with `xattr -c /path/to/application.app` (open issue [#2762](https://github.com/popcorn-official/popcorn-desktop/issues/2762))
 </details>
 
 <details><summary>&nbsp;<b>Popcorn Time has weird issue(s)</b></summary>
