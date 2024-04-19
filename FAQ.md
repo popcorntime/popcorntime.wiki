@@ -20,7 +20,7 @@ Some ISPs may block the website url. Make sure it's currently online by checking
 
 <details><summary>&nbsp;<b>Which installer to choose ?</b></summary>
 
-Find the installer(s) suitable for your Operating System and architecture (32/64bit) then ones with filenames ending in `-0.44.5` run on the old NW.js version (0.44.5) while the ones without it run on the new NW.js version (0.86.0). If after narrowing it down using the above there are still multiple available installers you can choose whichever you prefer/works best for you since only the installation method differs and they will otherwise produce the same result.
+Find the installer(s) suitable for your Operating System and architecture then ones with filenames ending in `-0.44.5` run on the old NW.js version (0.44.5) while the ones without it run on the new NW.js version (0.86.0). If after narrowing it down using the above there are still multiple available installers you can choose whichever you prefer/works best for you since only the installation method differs and they will otherwise produce the same result.
 </details>
 
 <details><summary>&nbsp;<b>What is NW.js and the different versions ?</b></summary>
